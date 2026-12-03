@@ -39,6 +39,6 @@ I enjoy experimenting, breaking limitations, and creating things that make techn
 
 Connect
 
-GitHub: @YOUR_USERNAME
+GitHub: @toxicseko4
 
 Built with curiosity, persistence, and a little bit of chaos
