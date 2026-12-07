@@ -1,6 +1,14 @@
+<div align="center">
+
+
 SEKO
 
 iOS Developer • Tweak Developer • Cybersecurity Enthusiast
+
+</div>
+
+
+👤 Who am I?
 
 hey, i’m Seko.
 
@@ -8,22 +16,22 @@ i’m a developer with a passion for modifying iOS, exploring the internals of A
 
 i enjoy experimenting with Objective-C, reverse engineering, and the possibilities of jailbreaking.
 
-About Me
+🧰 What I use
+
+Programming Languages & Frameworks
+
+Tools & Technologies
+
+Operating Systems
+
+📱 About Me
 	•	📱 iOS tweak developer
 	•	🛠️ Exploring Objective-C and Theos
 	•	🔐 Interested in cybersecurity
 	•	🍎 Passionate about iOS customization and jailbreak development
 	•	💻 Building projects that push the limits of iOS
 
-Technologies & Tools
-	•	Objective-C
-	•	Theos
-	•	Logos
-	•	UIKit
-	•	Debian packaging
-	•	Git & GitHub
-
-Projects
+🚀 Projects
 
 I work on jailbreak tweaks, iOS interface modifications, and experimental projects focused on bringing modern iOS features to older devices.
 
@@ -31,14 +39,25 @@ Some of my work includes:
 	•	26Safari — iOS Safari customization
 	•	CC18LiquidGlass — Liquid Glass-inspired Control Center enhancement
 
-Philosophy
+📊 GitHub Stats
+
+<div align="center">
+
+
+</div>
+
+
+💭 Philosophy
 
 I believe software should be more than what it was originally designed to be.
 
 I enjoy experimenting, breaking limitations, and creating things that make technology feel personal.
 
-Connect
+🌐 Connect
 
-GitHub: @toxicseko4
+<div align="center">
 
-Built with curiosity, persistence, and a little bit of chaos
+
+Built with curiosity, persistence, and a little bit of chaos.
+
+</div>
