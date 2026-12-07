@@ -13,11 +13,7 @@ iOS Developer • Tweak Developer • Cybersecurity Enthusiast
 </div>
 
 
-👤 Who am I
-
-honestly, just visit
-
-winaviation.github.io
+👤 Who am I?
 
 hey, i’m Seko.
 
